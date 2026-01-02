@@ -1,9 +1,9 @@
 * `gh-pages`
   * Live version. Always in a working state. Auto-merged into from `publish`.
 * `publish`
-  * Publish version. Always in a working state. Merged into from `staging`. Auto-merges into `gh-pages`.
+  * Publish version. Always in a working state. Merged into from `staging` via Pull Request. Auto-merges into `gh-pages`.
 * `staging`
-  * Staged version. Always in a working state. Merged into from `testing`.
+  * Staged version. Always in a working state. Merged into from `testing` via Pull Request.
 * `testing`
   * Staged version. May not always be in 100%-working state but mostly.
 
